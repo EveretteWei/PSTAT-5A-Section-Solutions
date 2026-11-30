@@ -19,6 +19,7 @@ Solutions for the labs, discussion sections, and quizzes, for review.
 - [Lab 7: Discussion 7 Worksheet](Labs/Lab7.pdf) — Mon 11/9
 - [Lab 8: Descriptive Statistics, Visualizations](Labs/Lab8.ipynb) — Mon 11/16, updated Tue 11/17 — download `listings.csv` from Canvas and put it in the same folder before running.
 - [Lab 9: Functions, Sampling Distributions](Labs/Lab9.ipynb) — Mon 11/23
+- [Lab 10: Sampling Distribution of the Sample Proportion](Labs/Lab10.ipynb) — Mon 11/30
 
 ## Discussions
 - [Discussion 1](Discussions/Discussion_1_Solutions.pdf) — Wed 9/30
@@ -29,6 +30,7 @@ Solutions for the labs, discussion sections, and quizzes, for review.
 - [Discussion 6: Discussion 6 Worksheet, Part 2](Discussions/Discussion_6_Part_2_Solutions.pdf) — Wed 11/4
 - Discussion 7 — Wed 11/11, cancelled for Veterans Day
 - [Discussion 8](Discussions/Discussion_8_Solutions.pdf) — Wed 11/18
+- Discussion 9 — Wed 11/25, cancelled for Thanksgiving
 
 ## Quizzes
 - [Quiz 1](Quizzes/Quiz_1_Solutions.pdf) — Mon 10/5
