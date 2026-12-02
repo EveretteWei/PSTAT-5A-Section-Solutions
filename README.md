@@ -31,6 +31,7 @@ Solutions for the labs, discussion sections, and quizzes, for review.
 - Discussion 7 — Wed 11/11, cancelled for Veterans Day
 - [Discussion 8](Discussions/Discussion_8_Solutions.pdf) — Wed 11/18
 - Discussion 9 — Wed 11/25, cancelled for Thanksgiving
+- [Discussion 10](Discussions/Discussion_10_Solutions.pdf) — Wed 12/2
 
 ## Quizzes
 - [Quiz 1](Quizzes/Quiz_1_Solutions.pdf) — Mon 10/5
